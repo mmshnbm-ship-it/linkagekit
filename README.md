@@ -1,7 +1,7 @@
 # linkagekit
 
 [![tests](https://github.com/mmshnbm-ship-it/linkagekit/actions/workflows/tests.yml/badge.svg)](https://github.com/mmshnbm-ship-it/linkagekit/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 **Kinematic analysis of planar four-bar linkages in Python.** It gives you position,
