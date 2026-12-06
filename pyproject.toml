@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "linkagekit"
+version = "0.1.0"
+description = "Kinematic analysis of planar four-bar linkages: position, velocity, acceleration, Grashof class, transmission angle and toggle positions."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mahamod Al Baridi" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21"]
+keywords = ["kinematics", "mechanism", "four-bar", "linkage", "machine dynamics", "mechanical engineering"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Education",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+dev = ["pytest>=7", "matplotlib>=3.5"]
+
+[project.scripts]
+linkagekit = "linkagekit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mmshnbm-ship-it/linkagekit"
+Issues = "https://github.com/mmshnbm-ship-it/linkagekit/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
